@@ -1,2 +1,2 @@
 <?php
-$theme_name = _("Default Theme");
+$theme_name = _("Horde H6 Nebula");
